@@ -104,6 +104,12 @@
   .by { font-style: italic; }
   .note { color: var(--muted); margin-top: 12px; }
   .edu { font-size: 19px; }
+  .abstract summary { list-style: none; cursor: pointer; }
+  .abstract summary::-webkit-details-marker { display: none; }
+  .abstract .abs-link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--linkline); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .abstract summary:hover .abs-link, .abstract[open] .abs-link { color: var(--accent); text-decoration-color: var(--accent); }
+  .abstract summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .abstract .desc { max-width: 720px; margin-top: 14px; }
   footer { margin-top: 80px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 11px; }
 
   @media (prefers-reduced-motion: reduce) {
@@ -146,20 +152,23 @@
           <div class="what">
             <h3 class="title">Information Design for Mitigating Volunteer's Dilemma</h3>
             <p class="desc">How a dispatch platform should disclose responder availability to strategic volunteers — Bayesian persuasion with many receivers, calibrated on Dutch cardiac-arrest dispatch data.</p>
+            <p class="desc by">Advised by <a href="https://weiliangliu0.github.io/">Weiliang Liu</a> and <a href="https://wtang.org/">Wei Tang</a> (CUHK), and <a href="https://tao-l.github.io/">Tao Lin</a> (CUHK-Shenzhen)</p>
           </div>
         </div>
         <div class="row">
           <div class="when mono">Jun 2026 – now</div>
           <div class="what">
-            <h3 class="title">Coarse Understanding in Persuasion</h3>
-            <p class="desc">Receivers who understand selection policies only through coarse state partitions, and which distinctions suffice for Bayesian inference.</p>
+            <h3 class="title">Learning under Coarse Policy Understanding</h3>
+            <p class="desc">Persuading a receiver who understands the sender's signaling scheme only through a coarse partition of states, unknown to the sender — and learning that partition from the receiver's actions.</p>
+            <p class="desc by">Advised by <a href="https://ieor.columbia.edu/content/yuchen-hu">Yuchen Hu</a> (Columbia)</p>
           </div>
         </div>
         <div class="row">
-          <div class="when mono">May 2026 – now</div>
+          <div class="when mono">May – Sep 2026</div>
           <div class="what">
             <h3 class="title">Framework-agnostic Evaluation for Healthcare Agents</h3>
-            <p class="desc">An evaluation protocol for medical multi-agent systems that separates candidate availability, decision errors and execution failures.</p>
+            <p class="desc">An evaluation protocol for medical multi-agent systems that separates candidate availability, aggregation errors and execution failures.</p>
+            <p class="desc by">Advised by <a href="https://business.wisc.edu/directory/profile/yu-ma/">Yu Ma</a> (UW–Madison)</p>
           </div>
         </div>
       </div>
@@ -173,7 +182,10 @@
           <div class="what">
             <h3 class="title">Information Design for Mitigating Volunteer's Dilemma</h3>
             <p class="desc by">with <a href="https://weiliangliu0.github.io/">Weiliang Liu</a>, <a href="https://tao-l.github.io/">Tao Lin</a> and <a href="https://wtang.org/">Wei Tang</a></p>
-            <div class="note mono">Working paper</div>
+            <details class="abstract">
+              <summary class="note mono">Working paper · <span class="abs-link">Abstract</span></summary>
+              <p class="desc">Volunteer dispatch platforms alert nearby volunteers to emergencies such as out-of-hospital cardiac arrest, and rescue succeeds if at least one volunteer responds. Alerting more volunteers makes help more available but also strengthens free-riding, because each individual's willingness to respond falls as the number of potential responders grows. We ask how a platform that observes the number of potential volunteers should disclose it, modeling the problem as Bayesian persuasion of many symmetric receivers whose response game is a volunteer's dilemma. We characterize optimal disclosure and show that an optimal policy needs only posteriors on two boundary regions of the belief simplex, which collapses the design problem to a finite-dimensional program. Our central result shows that full information, the policy that simply reveals the realized number of potential volunteers, always secures at least a 3/4 fraction of the optimal provision probability, uniformly over priors, cost–benefit ratios, and population sizes, and that this guarantee is sharp. In a calibration to historical data from a Dutch volunteer dispatch platform, full information attains 98–99% of the numerical optimum, and the 3/4 guarantee survives privately drawn heterogeneous costs whenever costs are stochastically dominated by the uniform distribution. As a result, full information is a strong default for volunteer dispatch platforms.</p>
+            </details>
           </div>
         </div>
       </div>
@@ -206,7 +218,7 @@
         </div>
         <div class="row">
           <div class="when mono">2021 – 25</div>
-          <div class="what">Soochow University, B.A. Accounting, B.S. Applied Psychology</div>
+          <div class="what">Soochow University, B.BA. Accounting, B.S. Applied Psychology</div>
         </div>
       </div>
     </section>
