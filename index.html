@@ -104,10 +104,6 @@
   .by { font-style: italic; }
   .note { color: var(--muted); margin-top: 12px; }
   .edu { font-size: 19px; }
-  .media { display: flex; flex-wrap: wrap; gap: 24px; }
-  .snap { margin: 0; flex: 0 1 300px; }
-  .snap img, .snap video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--photo); filter: var(--photo-filter); transition: filter 0.6s ease; }
-  .snap figcaption { color: var(--muted); margin-top: 10px; }
   .abstract summary { list-style: none; cursor: pointer; }
   .abstract summary::-webkit-details-marker { display: none; }
   .abstract .abs-link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--linkline); text-underline-offset: 4px; text-decoration-thickness: 1px; }
@@ -117,7 +113,7 @@
   footer { margin-top: 80px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 11px; }
 
   @media (prefers-reduced-motion: reduce) {
-    body, .portrait img, .snap img, .snap video, .toggle { transition: none; }
+    body, .portrait img, .toggle { transition: none; }
   }
 </style>
 </head>
@@ -255,15 +251,6 @@
         <div class="row">
           <div class="when mono">Interests</div>
           <div class="what">Chess, at the Berkeley and Columbia chess clubs · Classical guitar · Calligraphy · Cooking</div>
-        </div>
-        <div class="row">
-          <div class="when mono">Kitchen</div>
-          <div class="what media">
-            <figure class="snap">
-              <img src="/images/misc/wellington.jpg" alt="A beef Wellington wrapped in lattice-cut pastry and brushed with egg wash, ready for the oven" width="1200" height="900" loading="lazy">
-              <figcaption class="mono">Beef Wellington, before the oven</figcaption>
-            </figure>
-          </div>
         </div>
       </div>
     </section>
